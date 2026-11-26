@@ -9,7 +9,7 @@
 - Web & mobile products, digital marketing & growth, data & analytics
 
 ## Selected work
-- Manpower Operating System: candidate pipeline, client CRM, scheduling, and document automation in one platform. Clients: Golden Crown Overseas Pvt. Ltd. (Kathmandu, Nepal) and Golden Crown Facilities Management (Dubai, UAE)
+- Manpower Operating System: candidate pipeline, client CRM, scheduling, and document automation in one platform. Clients: a licensed recruitment agency in Kathmandu, Nepal, and its employer partner in Dubai, UAE
 - Social Media Manager Automation: AI content engine that plans, drafts, schedules, and reports across 7 channels with human approval. Client: Barsha Adhikari, content manager (Preston, UK)
 - Restaurant Management System: orders, kitchen flow, billing, and live sales — built for Aagaman Thakali Chulo (Gwarko, Lalitpur, Nepal)
 - CV Maestro (own product, live at https://cvmaestro.sajilomatics.com/): web app generating professional CVs in 9 templates plus Europass and Mirror formats; rebuilds uploaded CVs or generates from pasted plain text; Google sign-in, pay per CV
